@@ -58,4 +58,4 @@
 
 ---
 
-*Обновлено: 05 December 2026 · Elaya HQ · StageCoach Core
+*Обновлено: 06 December 2026 · Elaya HQ · StageCoach Core
